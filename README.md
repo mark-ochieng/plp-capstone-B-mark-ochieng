@@ -303,3 +303,15 @@ The project also demonstrates how analytical findings can be translated into pra
 - **Author:** John Mark Ochieng
 - **Programme:** Power Learn Project (PLP) — Data Analytics
 - **Track:** Track B — Fintech and Mobile Money
+
+## Stakeholder Deliverables
+
+The completed stakeholder reports are available in the `reports/` directory:
+
+1. [Executive Summary (PDF)](reports/executive_summary.pdf)
+2. [Visual Report (PDF)](reports/visual_report.pdf)
+3. [Stakeholder Presentation (PDF)](reports/slides.pdf)
+4. [Stakeholder Summary (Excel)](reports/stakeholder_summary.xlsx)
+
+The presentation contains a maximum of 10 slides. The visual report provides the supporting analytical charts and findings.
+
