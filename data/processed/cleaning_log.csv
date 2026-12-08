@@ -1,0 +1,257 @@
+check,result,details,chunk
+Required columns,Passed,All required columns are present.,1
+Missing values,Passed,0 missing values found.,1
+Duplicate rows,Passed,0 duplicate rows found.,1
+Transaction amounts,Passed,0 negative amounts found.,1
+Transaction types,Passed,0 invalid transaction types found.,1
+Fraud indicators,Passed,0 invalid fraud values; 0 invalid flag values.,1
+Account balances,Passed,0 negative balance values found.,1
+Transaction steps,Passed,0 invalid steps found.,1
+Required columns,Passed,All required columns are present.,2
+Missing values,Passed,0 missing values found.,2
+Duplicate rows,Passed,0 duplicate rows found.,2
+Transaction amounts,Passed,0 negative amounts found.,2
+Transaction types,Passed,0 invalid transaction types found.,2
+Fraud indicators,Passed,0 invalid fraud values; 0 invalid flag values.,2
+Account balances,Passed,0 negative balance values found.,2
+Transaction steps,Passed,0 invalid steps found.,2
+Required columns,Passed,All required columns are present.,3
+Missing values,Passed,0 missing values found.,3
+Duplicate rows,Passed,0 duplicate rows found.,3
+Transaction amounts,Passed,0 negative amounts found.,3
+Transaction types,Passed,0 invalid transaction types found.,3
+Fraud indicators,Passed,0 invalid fraud values; 0 invalid flag values.,3
+Account balances,Passed,0 negative balance values found.,3
+Transaction steps,Passed,0 invalid steps found.,3
+Required columns,Passed,All required columns are present.,4
+Missing values,Passed,0 missing values found.,4
+Duplicate rows,Passed,0 duplicate rows found.,4
+Transaction amounts,Passed,0 negative amounts found.,4
+Transaction types,Passed,0 invalid transaction types found.,4
+Fraud indicators,Passed,0 invalid fraud values; 0 invalid flag values.,4
+Account balances,Passed,0 negative balance values found.,4
+Transaction steps,Passed,0 invalid steps found.,4
+Required columns,Passed,All required columns are present.,5
+Missing values,Passed,0 missing values found.,5
+Duplicate rows,Passed,0 duplicate rows found.,5
+Transaction amounts,Passed,0 negative amounts found.,5
+Transaction types,Passed,0 invalid transaction types found.,5
+Fraud indicators,Passed,0 invalid fraud values; 0 invalid flag values.,5
+Account balances,Passed,0 negative balance values found.,5
+Transaction steps,Passed,0 invalid steps found.,5
+Required columns,Passed,All required columns are present.,6
+Missing values,Passed,0 missing values found.,6
+Duplicate rows,Passed,0 duplicate rows found.,6
+Transaction amounts,Passed,0 negative amounts found.,6
+Transaction types,Passed,0 invalid transaction types found.,6
+Fraud indicators,Passed,0 invalid fraud values; 0 invalid flag values.,6
+Account balances,Passed,0 negative balance values found.,6
+Transaction steps,Passed,0 invalid steps found.,6
+Required columns,Passed,All required columns are present.,7
+Missing values,Passed,0 missing values found.,7
+Duplicate rows,Passed,0 duplicate rows found.,7
+Transaction amounts,Passed,0 negative amounts found.,7
+Transaction types,Passed,0 invalid transaction types found.,7
+Fraud indicators,Passed,0 invalid fraud values; 0 invalid flag values.,7
+Account balances,Passed,0 negative balance values found.,7
+Transaction steps,Passed,0 invalid steps found.,7
+Required columns,Passed,All required columns are present.,8
+Missing values,Passed,0 missing values found.,8
+Duplicate rows,Passed,0 duplicate rows found.,8
+Transaction amounts,Passed,0 negative amounts found.,8
+Transaction types,Passed,0 invalid transaction types found.,8
+Fraud indicators,Passed,0 invalid fraud values; 0 invalid flag values.,8
+Account balances,Passed,0 negative balance values found.,8
+Transaction steps,Passed,0 invalid steps found.,8
+Required columns,Passed,All required columns are present.,9
+Missing values,Passed,0 missing values found.,9
+Duplicate rows,Passed,0 duplicate rows found.,9
+Transaction amounts,Passed,0 negative amounts found.,9
+Transaction types,Passed,0 invalid transaction types found.,9
+Fraud indicators,Passed,0 invalid fraud values; 0 invalid flag values.,9
+Account balances,Passed,0 negative balance values found.,9
+Transaction steps,Passed,0 invalid steps found.,9
+Required columns,Passed,All required columns are present.,10
+Missing values,Passed,0 missing values found.,10
+Duplicate rows,Passed,0 duplicate rows found.,10
+Transaction amounts,Passed,0 negative amounts found.,10
+Transaction types,Passed,0 invalid transaction types found.,10
+Fraud indicators,Passed,0 invalid fraud values; 0 invalid flag values.,10
+Account balances,Passed,0 negative balance values found.,10
+Transaction steps,Passed,0 invalid steps found.,10
+Required columns,Passed,All required columns are present.,11
+Missing values,Passed,0 missing values found.,11
+Duplicate rows,Passed,0 duplicate rows found.,11
+Transaction amounts,Passed,0 negative amounts found.,11
+Transaction types,Passed,0 invalid transaction types found.,11
+Fraud indicators,Passed,0 invalid fraud values; 0 invalid flag values.,11
+Account balances,Passed,0 negative balance values found.,11
+Transaction steps,Passed,0 invalid steps found.,11
+Required columns,Passed,All required columns are present.,12
+Missing values,Passed,0 missing values found.,12
+Duplicate rows,Passed,0 duplicate rows found.,12
+Transaction amounts,Passed,0 negative amounts found.,12
+Transaction types,Passed,0 invalid transaction types found.,12
+Fraud indicators,Passed,0 invalid fraud values; 0 invalid flag values.,12
+Account balances,Passed,0 negative balance values found.,12
+Transaction steps,Passed,0 invalid steps found.,12
+Required columns,Passed,All required columns are present.,13
+Missing values,Passed,0 missing values found.,13
+Duplicate rows,Passed,0 duplicate rows found.,13
+Transaction amounts,Passed,0 negative amounts found.,13
+Transaction types,Passed,0 invalid transaction types found.,13
+Fraud indicators,Passed,0 invalid fraud values; 0 invalid flag values.,13
+Account balances,Passed,0 negative balance values found.,13
+Transaction steps,Passed,0 invalid steps found.,13
+Required columns,Passed,All required columns are present.,14
+Missing values,Passed,0 missing values found.,14
+Duplicate rows,Passed,0 duplicate rows found.,14
+Transaction amounts,Passed,0 negative amounts found.,14
+Transaction types,Passed,0 invalid transaction types found.,14
+Fraud indicators,Passed,0 invalid fraud values; 0 invalid flag values.,14
+Account balances,Passed,0 negative balance values found.,14
+Transaction steps,Passed,0 invalid steps found.,14
+Required columns,Passed,All required columns are present.,15
+Missing values,Passed,0 missing values found.,15
+Duplicate rows,Passed,0 duplicate rows found.,15
+Transaction amounts,Passed,0 negative amounts found.,15
+Transaction types,Passed,0 invalid transaction types found.,15
+Fraud indicators,Passed,0 invalid fraud values; 0 invalid flag values.,15
+Account balances,Passed,0 negative balance values found.,15
+Transaction steps,Passed,0 invalid steps found.,15
+Required columns,Passed,All required columns are present.,16
+Missing values,Passed,0 missing values found.,16
+Duplicate rows,Passed,0 duplicate rows found.,16
+Transaction amounts,Passed,0 negative amounts found.,16
+Transaction types,Passed,0 invalid transaction types found.,16
+Fraud indicators,Passed,0 invalid fraud values; 0 invalid flag values.,16
+Account balances,Passed,0 negative balance values found.,16
+Transaction steps,Passed,0 invalid steps found.,16
+Required columns,Passed,All required columns are present.,17
+Missing values,Passed,0 missing values found.,17
+Duplicate rows,Passed,0 duplicate rows found.,17
+Transaction amounts,Passed,0 negative amounts found.,17
+Transaction types,Passed,0 invalid transaction types found.,17
+Fraud indicators,Passed,0 invalid fraud values; 0 invalid flag values.,17
+Account balances,Passed,0 negative balance values found.,17
+Transaction steps,Passed,0 invalid steps found.,17
+Required columns,Passed,All required columns are present.,18
+Missing values,Passed,0 missing values found.,18
+Duplicate rows,Passed,0 duplicate rows found.,18
+Transaction amounts,Passed,0 negative amounts found.,18
+Transaction types,Passed,0 invalid transaction types found.,18
+Fraud indicators,Passed,0 invalid fraud values; 0 invalid flag values.,18
+Account balances,Passed,0 negative balance values found.,18
+Transaction steps,Passed,0 invalid steps found.,18
+Required columns,Passed,All required columns are present.,19
+Missing values,Passed,0 missing values found.,19
+Duplicate rows,Passed,0 duplicate rows found.,19
+Transaction amounts,Passed,0 negative amounts found.,19
+Transaction types,Passed,0 invalid transaction types found.,19
+Fraud indicators,Passed,0 invalid fraud values; 0 invalid flag values.,19
+Account balances,Passed,0 negative balance values found.,19
+Transaction steps,Passed,0 invalid steps found.,19
+Required columns,Passed,All required columns are present.,20
+Missing values,Passed,0 missing values found.,20
+Duplicate rows,Passed,0 duplicate rows found.,20
+Transaction amounts,Passed,0 negative amounts found.,20
+Transaction types,Passed,0 invalid transaction types found.,20
+Fraud indicators,Passed,0 invalid fraud values; 0 invalid flag values.,20
+Account balances,Passed,0 negative balance values found.,20
+Transaction steps,Passed,0 invalid steps found.,20
+Required columns,Passed,All required columns are present.,21
+Missing values,Passed,0 missing values found.,21
+Duplicate rows,Passed,0 duplicate rows found.,21
+Transaction amounts,Passed,0 negative amounts found.,21
+Transaction types,Passed,0 invalid transaction types found.,21
+Fraud indicators,Passed,0 invalid fraud values; 0 invalid flag values.,21
+Account balances,Passed,0 negative balance values found.,21
+Transaction steps,Passed,0 invalid steps found.,21
+Required columns,Passed,All required columns are present.,22
+Missing values,Passed,0 missing values found.,22
+Duplicate rows,Passed,0 duplicate rows found.,22
+Transaction amounts,Passed,0 negative amounts found.,22
+Transaction types,Passed,0 invalid transaction types found.,22
+Fraud indicators,Passed,0 invalid fraud values; 0 invalid flag values.,22
+Account balances,Passed,0 negative balance values found.,22
+Transaction steps,Passed,0 invalid steps found.,22
+Required columns,Passed,All required columns are present.,23
+Missing values,Passed,0 missing values found.,23
+Duplicate rows,Passed,0 duplicate rows found.,23
+Transaction amounts,Passed,0 negative amounts found.,23
+Transaction types,Passed,0 invalid transaction types found.,23
+Fraud indicators,Passed,0 invalid fraud values; 0 invalid flag values.,23
+Account balances,Passed,0 negative balance values found.,23
+Transaction steps,Passed,0 invalid steps found.,23
+Required columns,Passed,All required columns are present.,24
+Missing values,Passed,0 missing values found.,24
+Duplicate rows,Passed,0 duplicate rows found.,24
+Transaction amounts,Passed,0 negative amounts found.,24
+Transaction types,Passed,0 invalid transaction types found.,24
+Fraud indicators,Passed,0 invalid fraud values; 0 invalid flag values.,24
+Account balances,Passed,0 negative balance values found.,24
+Transaction steps,Passed,0 invalid steps found.,24
+Required columns,Passed,All required columns are present.,25
+Missing values,Passed,0 missing values found.,25
+Duplicate rows,Passed,0 duplicate rows found.,25
+Transaction amounts,Passed,0 negative amounts found.,25
+Transaction types,Passed,0 invalid transaction types found.,25
+Fraud indicators,Passed,0 invalid fraud values; 0 invalid flag values.,25
+Account balances,Passed,0 negative balance values found.,25
+Transaction steps,Passed,0 invalid steps found.,25
+Required columns,Passed,All required columns are present.,26
+Missing values,Passed,0 missing values found.,26
+Duplicate rows,Passed,0 duplicate rows found.,26
+Transaction amounts,Passed,0 negative amounts found.,26
+Transaction types,Passed,0 invalid transaction types found.,26
+Fraud indicators,Passed,0 invalid fraud values; 0 invalid flag values.,26
+Account balances,Passed,0 negative balance values found.,26
+Transaction steps,Passed,0 invalid steps found.,26
+Required columns,Passed,All required columns are present.,27
+Missing values,Passed,0 missing values found.,27
+Duplicate rows,Passed,0 duplicate rows found.,27
+Transaction amounts,Passed,0 negative amounts found.,27
+Transaction types,Passed,0 invalid transaction types found.,27
+Fraud indicators,Passed,0 invalid fraud values; 0 invalid flag values.,27
+Account balances,Passed,0 negative balance values found.,27
+Transaction steps,Passed,0 invalid steps found.,27
+Required columns,Passed,All required columns are present.,28
+Missing values,Passed,0 missing values found.,28
+Duplicate rows,Passed,0 duplicate rows found.,28
+Transaction amounts,Passed,0 negative amounts found.,28
+Transaction types,Passed,0 invalid transaction types found.,28
+Fraud indicators,Passed,0 invalid fraud values; 0 invalid flag values.,28
+Account balances,Passed,0 negative balance values found.,28
+Transaction steps,Passed,0 invalid steps found.,28
+Required columns,Passed,All required columns are present.,29
+Missing values,Passed,0 missing values found.,29
+Duplicate rows,Passed,0 duplicate rows found.,29
+Transaction amounts,Passed,0 negative amounts found.,29
+Transaction types,Passed,0 invalid transaction types found.,29
+Fraud indicators,Passed,0 invalid fraud values; 0 invalid flag values.,29
+Account balances,Passed,0 negative balance values found.,29
+Transaction steps,Passed,0 invalid steps found.,29
+Required columns,Passed,All required columns are present.,30
+Missing values,Passed,0 missing values found.,30
+Duplicate rows,Passed,0 duplicate rows found.,30
+Transaction amounts,Passed,0 negative amounts found.,30
+Transaction types,Passed,0 invalid transaction types found.,30
+Fraud indicators,Passed,0 invalid fraud values; 0 invalid flag values.,30
+Account balances,Passed,0 negative balance values found.,30
+Transaction steps,Passed,0 invalid steps found.,30
+Required columns,Passed,All required columns are present.,31
+Missing values,Passed,0 missing values found.,31
+Duplicate rows,Passed,0 duplicate rows found.,31
+Transaction amounts,Passed,0 negative amounts found.,31
+Transaction types,Passed,0 invalid transaction types found.,31
+Fraud indicators,Passed,0 invalid fraud values; 0 invalid flag values.,31
+Account balances,Passed,0 negative balance values found.,31
+Transaction steps,Passed,0 invalid steps found.,31
+Required columns,Passed,All required columns are present.,32
+Missing values,Passed,0 missing values found.,32
+Duplicate rows,Passed,0 duplicate rows found.,32
+Transaction amounts,Passed,0 negative amounts found.,32
+Transaction types,Passed,0 invalid transaction types found.,32
+Fraud indicators,Passed,0 invalid fraud values; 0 invalid flag values.,32
+Account balances,Passed,0 negative balance values found.,32
+Transaction steps,Passed,0 invalid steps found.,32

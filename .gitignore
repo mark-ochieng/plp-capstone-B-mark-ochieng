@@ -1,0 +1,15 @@
+# Large dataset files
+data/raw/*.csv
+data/processed/paysim_cleaned.csv
+data/processed/paysim.db
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment files
+.venv/
+venv/
