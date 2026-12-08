@@ -296,3 +296,10 @@ The project also demonstrates how analytical findings can be translated into pra
 **Dataset:** PaySim Synthetic Mobile Money Transactions
 
 **Repository:** plp-capstone-B-mark-ochieng
+
+## Project Links and Author
+
+- **GitHub Repository:** [plp-capstone-B-mark-ochieng](https://github.com/mark-ochieng/plp-capstone-B-mark-ochieng)
+- **Author:** John Mark Ochieng
+- **Programme:** Power Learn Project (PLP) — Data Analytics
+- **Track:** Track B — Fintech and Mobile Money

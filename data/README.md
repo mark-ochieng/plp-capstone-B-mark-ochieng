@@ -41,3 +41,31 @@ to regenerate them after downloading the raw dataset.
 PaySim is a synthetic mobile-money transaction simulator.
 Please credit the dataset source and comply with the CC BY-SA 4.0 licence
 when redistributing or adapting the dataset.
+
+## Ethics and Privacy Statement
+
+### Personal and Sensitive Fields
+
+The dataset contains simulated account identifiers:
+- `nameOrig`: simulated sender account identifier.
+- `nameDest`: simulated recipient account identifier.
+
+It also contains transaction amounts, account balances, transaction types and fraud indicators. It does not contain actual customer names, phone numbers, physical addresses or verified personal identities.
+
+### Data Removal and Pseudonymisation
+
+No columns were removed or pseudonymised during cleaning. Sender and recipient identifiers were retained because they support account-level fraud analysis and relational database operations.
+
+These identifiers belong to the synthetic PaySim environment and are not verified real-world customer identifiers.
+
+### Privacy Protection in Published Outputs
+
+Published reports, charts, presentations and stakeholder summaries use aggregate statistics and transaction-type summaries. They do not publish individual sender or recipient identifiers.
+
+No attempt was made to identify real individuals from the simulated records.
+
+### Ethical Use and Limitations
+
+PaySim is a synthetic dataset. Its fraud patterns and transaction behaviour may not represent real-world mobile-money systems.
+
+The dataset is used solely for educational analytics, fraud-risk exploration and demonstration of data-analysis techniques. Its findings should not be used to accuse individuals, make real customer decisions or claim actual provider fraud performance.

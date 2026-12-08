@@ -13,3 +13,6 @@ __pycache__/
 # Environment files
 .venv/
 venv/
+
+# Temporary Microsoft Office lock files
+~$*
